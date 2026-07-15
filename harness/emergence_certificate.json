@@ -1,0 +1,236 @@
+{
+  "critical_extension": {
+    "event": {
+      "determinant": -1,
+      "fixed_space_dimension": 1,
+      "images": {
+        "x": [
+          "y+"
+        ],
+        "y": [
+          "x+"
+        ]
+      },
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "name": "C",
+      "primitive_fixed_covector": [
+        1,
+        1
+      ],
+      "total_image_word_length": 2
+    },
+    "extended_common_fixed_space_dimension": 0
+  },
+  "model": {
+    "carrier": "one-vertex bouquet of two oriented loops",
+    "homology_basis": [
+      "x",
+      "y"
+    ],
+    "matrix_convention": "columns are abelianised images of x and y; cycles are column vectors; [P,Q] applies P first and Q second, yielding QP gamma",
+    "maximum_edge_image_word_length": 2,
+    "primitive_cycle_coordinate_radius": 2,
+    "signed_step_order": [
+      "x+",
+      "y+",
+      "x-",
+      "y-"
+    ]
+  },
+  "order_effect": {
+    "initial_cycle": [
+      1,
+      -1
+    ],
+    "initial_period": 1,
+    "protected_generator_used": "B",
+    "same_event_multiset": true,
+    "schedules": [
+      {
+        "cycle_trace": [
+          [
+            1,
+            -1
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "events": [
+          "B",
+          "C"
+        ],
+        "period_trace": [
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "cycle_trace": [
+          [
+            1,
+            -1
+          ],
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            0
+          ]
+        ],
+        "events": [
+          "C",
+          "B"
+        ],
+        "period_trace": [
+          1,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "shared_schedule_context": {
+      "active_sets": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "budget_increments": [
+        "1/3",
+        "1/3",
+        "1/3"
+      ],
+      "capacity": 1,
+      "channel_count": 3,
+      "channel_index_origin": 0,
+      "full_arsenal_coverage": true,
+      "paper_channel_index_origin": 1
+    },
+    "terminal_zero_count": 1
+  },
+  "protected_channel": {
+    "common_fixed_space_dimension": 1,
+    "generators": [
+      {
+        "determinant": -1,
+        "fixed_space_dimension": 1,
+        "images": {
+          "x": [
+            "x+"
+          ],
+          "y": [
+            "y-"
+          ]
+        },
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "name": "A",
+        "primitive_fixed_covector": [
+          1,
+          0
+        ],
+        "total_image_word_length": 2
+      },
+      {
+        "determinant": 1,
+        "fixed_space_dimension": 1,
+        "images": {
+          "x": [
+            "x+",
+            "y+"
+          ],
+          "y": [
+            "y+"
+          ]
+        },
+        "matrix": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "name": "B",
+        "primitive_fixed_covector": [
+          1,
+          0
+        ],
+        "total_image_word_length": 3
+      }
+    ],
+    "noncommuting": true,
+    "primitive_common_fixed_covector": [
+      1,
+      0
+    ],
+    "products": {
+      "AB": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          -1
+        ]
+      ],
+      "BA": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ]
+    }
+  },
+  "schema": "idnd-emergence-v1",
+  "scope": "exhaustive within the declared bounded bouquet model",
+  "selection": {
+    "exhaustive_admissible_record_count": 544,
+    "minimum_total_image_word_length": 7,
+    "objective": "minimum total image-word length over every eligible ordered generator pair, critical event, protected driver, and bounded primitive cycle; then canonical signed-word, event-role, driver, and primitive-cycle order"
+  },
+  "universe": {
+    "distinct_induced_matrix_count": 169,
+    "eligible_event_count": 16,
+    "raw_map_count": 441,
+    "signed_path_count": 21
+  }
+}
