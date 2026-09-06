@@ -13,6 +13,33 @@
 **Axiomatic core:** [NC2.5 v2.1](https://doi.org/10.17605/OSF.IO/NHTC5)  
 **License:** CC BY-NC-ND 4.0
 
+---
+
+### Run it
+
+Python 3, standard library only, nothing to install:
+
+```bash
+python harness/check_bundle.py
+```
+
+**What a green run establishes.** The declared finite fixtures, the bounded search
+model, its exact certificate and the rejection controls. The certificate is
+re-derived by [`harness/emergence_verify.py`](harness/emergence_verify.py), which
+imports nothing from the search and rebuilds the model itself, so the replay is
+independent of the thing it checks. The gate additionally holds the code, the
+harness notes and the paper in agreement with one another.
+
+**What it does not establish.** Correspondence to any real system. In the harness's
+own words, it "cannot certify carrier completeness, witness relevance, channel
+coverage, or budget calibration/provenance for a real system; those are
+correspondence obligations outside the finite replay"
+([`harness/README.md`](harness/README.md)). It is a finite-state witness and
+regression suite, not a proof-assistant formalisation: the paper's lemmas are
+instantiated on exact-rational fixtures, they are not machine-checked as theorems.
+
+---
+
 This repository contains the paper, its protected publication artifacts, and the reproducible finite-state harness. The paper separates a drifting budget ledger from a witness ledger that can remain exactly constant through tunnelled switching or through a non-trivial event alphabet with a shared fixed covector.
 
 ## Core results
@@ -58,13 +85,13 @@ The search result is an exact finite certificate within its declared bounded mod
 
 ## Verify provenance
 
-Import the PETRONUS Research public key, then run:
+Signatures are made by **PETRONUS Research** `<research@petronus.eu>`, primary key fingerprint `9E80 3F80 37EE 98E5 846C  E38B 0C7F 9CBB 6D54 185D` (the signing subkey is `AA88 B5D4 FAB3 24D0 A798 8F73 6710 A075 F83B 340B`). The key is published as `PETRONUS-Research-public-key.asc` in the [NCNC corpus repository](https://github.com/petronushowcore-mx/REPO-NCNC-corpus). Import it, then run:
 
 ```bash
 gpg --verify "provenance/Identity-Does-Not-Drift.md.sig" "paper/Identity-Does-Not-Drift.md"
 gpg --verify "provenance/Identity-Does-Not-Drift.pdf.sig" "paper/Identity-Does-Not-Drift.pdf"
 gpg --verify "provenance/Identity-Does-Not-Drift-cover.png.sig" "assets/Identity-Does-Not-Drift-cover.png"
-ots verify "provenance/Identity-Does-Not-Drift.md.ots"
+ots verify "provenance/Identity-Does-Not-Drift.md.ots" -f "paper/Identity-Does-Not-Drift.md"
 ```
 
 ## License
