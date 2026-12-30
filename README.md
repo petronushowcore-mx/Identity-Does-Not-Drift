@@ -13,6 +13,8 @@
 **Axiomatic core:** [NC2.5 v2.1](https://doi.org/10.17605/OSF.IO/NHTC5)  
 **License:** CC BY-NC-ND 4.0
 
+> GitHub does not show all formulas of the note correctly. [The article on petronus.eu](https://petronus.eu/blog/identity-does-not-drift/) shows all of them, and an unsigned PDF reading copy is in [reading-copies/](reading-copies/). The signature of the Markdown source is in [provenance/](provenance/).
+
 ---
 
 ### Run it
