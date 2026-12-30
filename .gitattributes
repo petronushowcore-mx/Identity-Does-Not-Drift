@@ -1,0 +1,4 @@
+* text=auto eol=lf
+harness/README.md text eol=crlf
+harness/check_bundle.py text eol=crlf
+harness/teeth_audit.py text eol=crlf
